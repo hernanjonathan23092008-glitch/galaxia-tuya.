@@ -1,0 +1,2 @@
+# galaxia-tuya.
+para ella
